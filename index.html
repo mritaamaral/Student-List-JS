@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Lista de Alunos</title>
+</head>
+
+<body>
+    <header id="main-header">
+        <h1>Lista de Alunos - DOM</h1>
+    </header>
+
+    <main>
+        <form id="formCadastro">
+            <div class="campo">
+                <label>Nome: </label>
+                <input type="text" id="input-name">
+
+                <label>Trabalho: </label>
+                <input type="number" id="input-workgrade">
+
+                <label>Prova: </label>
+                <input type="number" id="input-examgrade">
+            </div>
+        </form>
+
+        <button id="btn-submit">Inserir</button>
+
+        <table id="table-class">
+            <tr>
+                <th>Nome</th>
+                <th>Trabalho</th>
+                <th>Prova</th>
+                <th>Média</th>
+                <th>Ações</th>
+            </tr>
+        </table>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

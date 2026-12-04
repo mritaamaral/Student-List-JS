@@ -1,0 +1,85 @@
+#main-header {
+    color: rgb(255, 255, 255);
+    background-color: #1f4160;
+    padding: 25px;
+    max-width: 100%;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    margin: 0;
+}
+
+#table-class {
+    margin: 60px auto;
+    align-items: center;
+    width: 70%;
+    border-collapse: collapse;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+th,
+td {
+    border: 1px solid #000000;
+    padding: 8px 12px;
+    text-align: center;
+}
+
+.campo {
+    margin: 40px auto;
+    display: flex;
+    width: 30%;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 16px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#input-name,
+#input-workgrade,
+#input-examgrade {
+    border: 1px solid;
+    border-radius: 10px;
+    padding: 8px;
+}
+
+#btn-submit {
+    margin: 20px auto;
+    padding: 14px 60px;
+    display: block;
+    align-items: center;
+    justify-content: center;
+    background-color: #1f4160;
+    color: white;
+    border-radius: 30px;
+    font-size: 16px;
+    border: 1px solid;
+    cursor: pointer;
+    transition: 2ms;
+}
+
+#btn-submit:hover {
+    background-color: #101e41;
+    transform: scale(1.05);
+}
+
+#td-delete {
+    text-align: center;
+    vertical-align: middle;
+}
+
+.btn-delete{
+    padding: 10px 20px;
+    width: 100%;
+    background-color: #be1a1a;
+    color: white;
+    border-radius: 20px;
+    border: 1px solid;
+    cursor: pointer;
+}
+
+.btn-delete:hover{
+    background-color: #911414;
+    transition: 1ms;
+}
